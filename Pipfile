@@ -1,0 +1,16 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+django = "==4.2.7"
+djangorestframework = "==3.14.0"
+boto3 = "==1.28.38"
+python-dotenv = "==1.0.0"
+moto = {extras = ["s3", "dynamodb"], version = "==4.2.9"}
+
+[dev-packages]
+
+[requires]
+python_version = "3.12"
